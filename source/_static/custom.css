@@ -1,0 +1,255 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Dancing+Script:wght@500;600;700&family=Nunito:wght@400;500;600;700;800&display=swap');
+
+/* =================================
+   🎀 PINK PRINCESS DOCUMENTATION
+   ================================= */
+
+:root {
+    --pink: #e8a0ba;
+    --deep-pink: #c45d87;
+    --rose: #ad5277;
+    --blush: #fff0f5;
+    --light-pink: #fff8fb;
+    --border-pink: #f1c5d6;
+    --text: #66505b;
+}
+
+/* Main background */
+html, body {
+    background: linear-gradient(
+        135deg,
+        #fff0f6 0%,
+        #ffe2ed 45%,
+        #fff7fa 100%
+    ) !important;
+    color: var(--text);
+    font-family: 'Nunito', sans-serif;
+}
+
+/* Wider overall layout */
+div.document {
+    width: 92%;
+    max-width: 1250px;
+    margin: 35px auto;
+    background: transparent;
+}
+
+/* Main content card */
+div.body {
+    background: linear-gradient(
+        145deg,
+        #ffffff 0%,
+        #fff8fb 100%
+    );
+    border: 2px solid #f4d2df;
+    border-radius: 20px;
+    padding: 38px;
+    box-shadow: 0 10px 35px rgba(190, 105, 140, 0.13);
+    position: relative;
+    overflow: hidden;
+}
+
+/* Decorative sparkle corners */
+div.body::before {
+    content: "✧  ✦  ˚";
+    position: absolute;
+    top: 12px;
+    right: 20px;
+    color: #e8a0ba;
+    font-size: 25px;
+    letter-spacing: 8px;
+    pointer-events: none;
+}
+
+div.body::after {
+    content: "✧";
+    position: absolute;
+    bottom: 12px;
+    right: 24px;
+    color: #e8a0ba;
+    font-size: 24px;
+    pointer-events: none;
+}
+
+/* Cursive headings */
+div.body h1,
+div.body h2,
+div.body h3 {
+    font-family: 'Dancing Script', cursive;
+    font-weight: 700;
+    color: #bd6288;
+}
+
+div.body h1 {
+    font-size: 46px;
+    border-bottom: 2px solid #f1c5d6;
+    padding-bottom: 15px;
+}
+
+div.body h2 {
+    font-size: 36px;
+    border-bottom: 1px solid #f6dce6;
+    padding-bottom: 8px;
+}
+
+div.body h3 {
+    font-size: 29px;
+}
+
+/* Pretty paragraphs */
+div.body p,
+div.body li {
+    line-height: 1.85;
+}
+
+/* Links */
+a {
+    color: #bd5f87;
+    text-decoration: none;
+    transition: color 0.2s ease;
+}
+
+a:hover {
+    color: #873b60;
+    text-decoration: underline;
+}
+
+/* Pink sidebar */
+div.sphinxsidebar {
+    background: linear-gradient(
+        160deg,
+        #f9dce8,
+        #fceaf1,
+        #f7d8e5
+    );
+    border: 1px solid #edbfd1;
+    border-radius: 20px;
+    padding: 20px;
+    box-shadow: 0 8px 25px rgba(190, 105, 140, 0.12);
+}
+
+div.sphinxsidebar h3,
+div.sphinxsidebar h4 {
+    color: #a94e73;
+    font-family: 'Dancing Script', cursive;
+    font-size: 27px;
+}
+
+div.sphinxsidebar a {
+    color: #914562;
+    font-weight: 600;
+}
+
+div.sphinxsidebar a:hover {
+    color: #c45d87;
+}
+
+/* Sidebar search box */
+div.sphinxsidebar input {
+    border: 1px solid #e9b4c9;
+    border-radius: 8px;
+    padding: 7px;
+    background: #fffafd;
+}
+
+/* Navigation bar */
+div.related {
+    background: #f5d6e2;
+    border: 1px solid #edc1d2;
+    border-radius: 12px;
+    padding: 10px;
+}
+
+div.related a {
+    color: #954563;
+    font-weight: 700;
+}
+
+/* Code blocks */
+div.highlight,
+pre {
+    background: #fff0f6 !important;
+    color: #704b5d !important;
+    border: 1px solid #f0c6d7;
+    border-radius: 12px;
+    padding: 15px;
+}
+
+code {
+    background: #fce5ee;
+    color: #a34e73;
+    border-radius: 5px;
+    padding: 3px 6px;
+}
+
+/* Tables */
+table.docutils {
+    border-collapse: separate;
+    border-spacing: 0;
+    border-radius: 12px;
+    overflow: hidden;
+    border: 1px solid #efc5d5;
+}
+
+table.docutils th {
+    background: #edbfd1;
+    color: #793e59;
+    padding: 12px;
+}
+
+table.docutils td {
+    background: #fff9fc;
+    border: 1px solid #f5dce6;
+    padding: 12px;
+}
+
+/* Blockquotes */
+blockquote {
+    background: #fff0f5;
+    border-left: 4px solid #d986a7;
+    border-radius: 0 12px 12px 0;
+    padding: 12px 20px;
+}
+
+/* Footer */
+div.footer {
+    color: #a46b83;
+    padding: 20px;
+}
+
+/* Selection */
+::selection {
+    background: #eab3c9;
+    color: #713d56;
+}
+
+/* Scrollbar */
+::-webkit-scrollbar {
+    width: 10px;
+}
+
+::-webkit-scrollbar-thumb {
+    background: #e5a4bc;
+    border-radius: 20px;
+}
+
+::-webkit-scrollbar-track {
+    background: #fff0f5;
+}
+
+/* Responsive layout */
+@media (max-width: 768px) {
+    div.document {
+        width: 96%;
+    }
+
+    div.body {
+        padding: 20px;
+    }
+
+    div.body h1 {
+        font-size: 34px;
+    }
+}
+
